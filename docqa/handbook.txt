@@ -1,0 +1,13 @@
+Library: The library of the fictional Hilltop College is open from 9 am to 8 pm, Monday to Saturday. It is closed on Sunday.
+
+Borrowing: A student may borrow up to 4 books at a time for 14 days. The late fine is 2 rupees per book per day.
+
+Attendance: Students need at least 75 percent attendance to sit for the end semester examination.
+
+Hostel: Hostel gates close at 9 pm. Visitors are allowed in the common room only, between 4 pm and 6 pm.
+
+Fees: Semester fees must be paid by the 10th of January and the 10th of July. A late fee of 500 rupees applies after that.
+
+Laboratory: Students must wear closed shoes in the laboratory. Food and drink are not allowed inside.
+
+Scholarship: Students with a CGPA of 8.5 or higher may apply for the merit scholarship each August.
